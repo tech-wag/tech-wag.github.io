@@ -52,6 +52,12 @@ ul{padding-left:20px;margin:8px 0}li{margin:6px 0}
 .pub .t{font-weight:600}
 .tag{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:4px;margin-right:6px;vertical-align:1px}
 .t-acc{background:#e5f4e4;color:#1e6b2a}.t-rev{background:#f9eeda;color:#7a5410}.t-pre{background:#eef0f3;color:#4a5361}
+.talk{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0;display:grid;grid-template-columns:120px 1fr;gap:14px}
+.talk .d{font-family:Georgia,serif;font-weight:600;color:var(--accent);line-height:1.3}
+.talk .d small{display:block;font-family:inherit;font-weight:400;color:var(--muted);font-size:.8rem}
+.talk .t{font-weight:600}
+.t-up{background:#e8eefa;color:#1f4e79}
+@media(max-width:600px){.talk{grid-template-columns:1fr;gap:4px}}
 .job{margin-bottom:22px}.job h3{margin-bottom:0}
 footer{padding:32px 0 56px;color:var(--muted);font-size:.85rem}
 @media(max-width:600px){h1{font-size:1.9rem}header{padding-top:40px}}
@@ -72,7 +78,7 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.85rem}
 </div></header>
 
 <nav><div class="wrap">
-<a href="#about">About</a><a href="#research">Research</a><a href="#judging">Judging &amp; review</a><a href="#experience">Experience</a><a href="#talks">Talks</a><a href="#community">Mentoring</a><a href="#honors">Honors</a>
+<a href="#about">About</a><a href="#talks">Talks</a><a href="#research">Research</a><a href="#judging">Judging &amp; review</a><a href="#experience">Experience</a><a href="#community">Mentoring</a><a href="#honors">Honors</a>
 </div></nav>
 
 <main class="wrap">
@@ -85,13 +91,32 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.85rem}
 </div>
 </section>
 
+<section id="talks">
+<h2>Public talks</h2>
+<div class="stats">
+<div class="stat"><b>4</b><span>talks scheduled, Dec 2026 – 2027</span></div>
+<div class="stat"><b>2</b><span>universities hosting in 2027</span></div>
+</div>
+
+<h3>Upcoming</h3>
+<div class="talk"><div class="d">Dec 15, 2026<small>Online</small></div><div><span class="tag t-up">Webinar</span><span class="t">AI Writes the Tests. Who Verifies the AI?</span><br><span class="meta">BrowserStack webinar · how a shared test framework grew into an AI-assisted SDLC, and how to verify AI-generated work with evals</span></div></div>
+<div class="talk"><div class="d">Jan 27, 2027<small>Kennesaw, GA</small></div><div><span class="tag t-up">Invited talk</span><span class="t">Engineering leadership and AI in financial services</span><br><span class="meta">Kennesaw State University, hosted with the IEEE Computational Intelligence Society Atlanta chapter · for engineering students</span></div></div>
+<div class="talk"><div class="d">Feb 12, 2027<small>Jacksonville, AL</small></div><div><span class="tag t-up">Accepted</span><span class="t">AI Forward Summit: From Classroom to Career</span><br><span class="meta">Jacksonville State University · 30-minute breakout presentation on preparing students for an AI-shaped workforce</span></div></div>
+<div class="talk"><div class="d">2027<small>Daytona Beach, FL</small></div><div><span class="tag t-up">Paper talk</span><span class="t">Scoring the Unscored: Machine Learning and Alternative Data for Credit Accuracy in Payday and Earned Wage Lending</span><br><span class="meta">IEEE SoutheastCon 2027 · oral presentation of the accepted paper</span></div></div>
+
+<h3>Past</h3>
+<div class="talk"><div class="d">Oct 2026<small>Atlanta, GA</small></div><div><span class="tag t-pre">Talk</span><span class="t">QA's path into agentic AI and visual testing</span><br><span class="meta">BrowserStack StackConnect Atlanta</span></div></div>
+<div class="talk"><div class="d">Aug 2026<small>Conference</small></div><div><span class="tag t-pre">Workshop</span><span class="t">Legacy vs. Autonomous QA Arena</span><br><span class="meta">TestMu Conference 2026</span></div></div>
+<p class="meta">Recorded talk: <a href="https://www.youtube.com/watch?v=Pu6Xx3G_dx8">watch on YouTube</a>.</p>
+</section>
+
 <section id="research">
 <h2>Research &amp; publications</h2>
 <div class="stats">
 <div class="stat"><b>1</b><span>peer-reviewed paper accepted</span></div>
 <div class="stat"><b>5</b><span>SSRN preprints</span></div>
-<div class="stat"><b>501</b><span>SSRN abstract views</span></div>
-<div class="stat"><b>131</b><span>SSRN downloads</span></div>
+<div class="stat"><b>539</b><span>SSRN abstract views</span></div>
+<div class="stat"><b>140</b><span>SSRN downloads</span></div>
 </div>
 <p class="meta">SSRN figures as of December 2026.</p>
 
@@ -158,15 +183,6 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.85rem}
 <ul><li>Quality engineering lead and architect for Home Loans on the EASE platform; built an API standards framework adopted across Home Loans, Auto, Cards and Retail Banking.</li></ul></div>
 <div class="job"><h3>First Tennessee Bank · Memphis, TN</h3><p class="meta">Technical Lead, 2010 – 2014</p></div>
 <p class="meta">Education: B.E., Information Science (with Distinction), Visvesvaraya Technological University, India.</p>
-</section>
-
-<section id="talks">
-<h2>Talks &amp; workshops</h2>
-<ul>
-<li><b>BrowserStack StackConnect Atlanta</b>, Oct 2026: QA's path into agentic AI and visual testing</li>
-<li><b>TestMu Conference 2026</b>, Aug 2026: workshop, <i>Legacy vs. Autonomous QA Arena</i></li>
-<li><b>Kennesaw State University</b>, Jan 2027: engineering leadership and AI in financial services (upcoming)</li>
-</ul>
 </section>
 
 <section id="community">
